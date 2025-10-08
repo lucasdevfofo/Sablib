@@ -1,5 +1,4 @@
-package com.example.sabilib // MANTENHA O SEU PACOTE CORRETO!
-
+package com.example.sabilib
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
